@@ -1,0 +1,13 @@
+{
+  "toolchain": "fpm-vm-1/0.2.0",
+  "format": 1,
+  "requirements": {
+    "freslest-vm": "0.2.0"
+  },
+  "packages": {
+    "freslest-vm": {
+      "version": "0.2.0",
+      "sha256": "5199c7d4ecafdd786bba2f1bd8e0e497c347f759614c7971b002cb06412c0e3f"
+    }
+  }
+}

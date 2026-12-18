@@ -1,0 +1,33 @@
+{
+  "id": "hello-c",
+  "name": "hello_c",
+  "version": 1,
+  "developer": "hello-c",
+  "description": "Freslest c app",
+  "category": 2,
+  "entry": "main",
+  "target": "esp32s3",
+  "abi": 2,
+  "min_os": "1.5.4",
+  "targets": [
+    "internal",
+    "sd",
+    "usb"
+  ],
+  "screens": [
+    "ILI9488",
+    "ILI9341",
+    "VGA"
+  ],
+  "permissions": [
+    "graphics"
+  ],
+  "build": {
+    "output": "hello_c",
+    "source": "src/main.c",
+    "standard": "fvm1-c"
+  },
+  "dependencies": {
+    "freslest-vm": "0.2.0"
+  }
+}
