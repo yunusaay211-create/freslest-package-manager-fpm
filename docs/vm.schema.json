@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Freslest VM application project",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,23}$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[ -~]+$",
+      "maxLength": 34
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 999999
+    },
+    "developer": {
+      "type": "string",
+      "pattern": "^[ -~]+$",
+      "maxLength": 29
+    },
+    "description": {
+      "type": "string",
+      "pattern": "^[ -~]+$",
+      "maxLength": 96
+    },
+    "category": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "entry": {
+      "const": "main"
+    },
+    "target": {
+      "const": "esp32s3"
+    },
+    "abi": {
+      "const": 2
+    },
+    "min_os": {
+      "const": "1.5.4"
+    },
+    "targets": {
+      "const": [
+        "internal",
+        "sd",
+        "usb"
+      ]
+    },
+    "screens": {
+      "const": [
+        "ILI9488",
+        "ILI9341",
+        "VGA"
+      ]
+    },
+    "permissions": {
+      "enum": [
+        [
+          "graphics"
+        ],
+        [
+          "graphics",
+          "input"
+        ]
+      ]
+    },
+    "build": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "standard": {
+              "const": "fvm1-cpp"
+            },
+            "source": {
+              "const": "src/main.cpp"
+            },
+            "output": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{1,48}$"
+            }
+          },
+          "required": [
+            "standard",
+            "source",
+            "output"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "standard": {
+              "const": "fvm1-c"
+            },
+            "source": {
+              "const": "src/main.c"
+            },
+            "output": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{1,48}$"
+            }
+          },
+          "required": [
+            "standard",
+            "source",
+            "output"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "standard": {
+              "const": "fvm1-cs"
+            },
+            "source": {
+              "const": "src/Main.cs"
+            },
+            "output": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{1,48}$"
+            }
+          },
+          "required": [
+            "standard",
+            "source",
+            "output"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "standard": {
+              "const": "fvm1-python"
+            },
+            "source": {
+              "const": "src/main.py"
+            },
+            "output": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{1,48}$"
+            }
+          },
+          "required": [
+            "standard",
+            "source",
+            "output"
+          ]
+        }
+      ]
+    },
+    "dependencies": {
+      "type": "object",
+      "required": [
+        "freslest-vm"
+      ],
+      "properties": {
+        "freslest-vm": {
+          "const": "0.2.0"
+        }
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "version",
+    "developer",
+    "description",
+    "category",
+    "entry",
+    "target",
+    "abi",
+    "min_os",
+    "targets",
+    "screens",
+    "permissions",
+    "build",
+    "dependencies"
+  ]
+}

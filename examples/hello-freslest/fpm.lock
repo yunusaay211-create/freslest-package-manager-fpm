@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "requirements": {
+    "freslest-sdk": "^0.1.0"
+  },
+  "packages": {
+    "freslest-sdk": {
+      "version": "0.1.0",
+      "sha256": "59812b79a52589f8c1b0c8800a73a381fa02e3acf44faa5d69b17609cf069161"
+    }
+  }
+}

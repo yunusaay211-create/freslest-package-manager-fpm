@@ -1,0 +1,22 @@
+{
+  "id": "hello-freslest",
+  "name": "Hello Freslest",
+  "version": 1,
+  "developer": "Freslest",
+  "description": "A C++ greeting for Freslest OS.",
+  "category": 2,
+  "entry": "card",
+  "target": "esp32s3",
+  "abi": 1,
+  "min_os": "1.5.4",
+  "targets": ["internal", "sd", "usb"],
+  "screens": ["ILI9488", "ILI9341", "VGA"],
+  "permissions": [],
+  "build": {
+    "source": "src/main.cpp",
+    "standard": "gnu++17"
+  },
+  "dependencies": {
+    "freslest-sdk": "^0.1.0"
+  }
+}

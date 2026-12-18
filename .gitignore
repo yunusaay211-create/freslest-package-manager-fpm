@@ -1,0 +1,13 @@
+.fpm/
+dist/
+*.o
+*.exe
+*.elf
+*.bin
+*.zip
+/fpm
+.env*
+*.key
+*.pem
+*.sqlite*
+.DS_Store

@@ -1,0 +1,1 @@
+{"name":"freslest-colors","version":"1.0.0","description":"RGB565 constants for VM1 C and C++","dependencies":{"freslest-vm":"0.2.0"}}

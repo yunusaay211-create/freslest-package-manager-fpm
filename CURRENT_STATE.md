@@ -1,0 +1,7 @@
+# Baseline · 18 December 2026
+
+- FPM 0.1.0 from the verified bundle at 6d9900c. Preserve main history and work on work/fpm-multilanguage-compiler. Its C++17 constexpr SDK emits a signed-store submission for ABI 1 text cards. No runtime instructions are loaded.
+- Freslest-OS-ESP32S3 main targets 1.1. The system-vga head 339c191 already sets PROJECT_VER and installer to 1.5.4. Use the descendant work/fpm-abi1-catalog at 443aab2 with its zero asset-size fix. Separate work/fpm-runtime-1.5.4 and work/fpm-package-support review branches. Do not increment or overwrite existing releases. No GitHub builds.
+- Files uses worker tasks with mount locks for LittleFS, SD SPI and native USB Host MSC. Device transfer mode occupies USB. The existing store signs cards and asset hashes and maintains A/B installed slots. It has no standalone .fpm loader. The hosted JS backend also builds the standalone server. Existing deployments are independent of Git.
+- USB OS update is a ZIP with freslest-update.json format 2 and firmware/freslest_os_s3.bin. The existing A/B v2 OS limit is 0x1b0000 per slot. Keep board pins and the data partitions intact. A firmware build with the loader is necessary even for boards already showing 1.5.4.
+- Local Linux x64 has ESP-IDF 5.4.4, Xtensa GCC 14.2.0, Go 1.27.4, Python and Node. No attached board or Windows session. Target N16R8 only, 16 MiB flash and 8 MiB OPI PSRAM. A no-PSRAM firmware is unsupported. Configured Arduino loop stack 24576 bytes. No measured device heap, FPS or stack high-water values.
