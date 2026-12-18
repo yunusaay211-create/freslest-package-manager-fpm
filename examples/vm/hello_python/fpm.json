@@ -1,0 +1,33 @@
+{
+  "id": "hello-python",
+  "name": "hello_python",
+  "version": 1,
+  "developer": "hello-python",
+  "description": "Freslest python app",
+  "category": 2,
+  "entry": "main",
+  "target": "esp32s3",
+  "abi": 2,
+  "min_os": "1.5.4",
+  "targets": [
+    "internal",
+    "sd",
+    "usb"
+  ],
+  "screens": [
+    "ILI9488",
+    "ILI9341",
+    "VGA"
+  ],
+  "permissions": [
+    "graphics"
+  ],
+  "build": {
+    "output": "hello_python",
+    "source": "src/main.py",
+    "standard": "fvm1-python"
+  },
+  "dependencies": {
+    "freslest-vm": "0.2.0"
+  }
+}

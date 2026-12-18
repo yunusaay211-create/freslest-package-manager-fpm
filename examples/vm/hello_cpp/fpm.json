@@ -1,0 +1,33 @@
+{
+  "id": "hello-cpp",
+  "name": "hello_cpp",
+  "version": 1,
+  "developer": "hello-cpp",
+  "description": "Freslest cpp app",
+  "category": 2,
+  "entry": "main",
+  "target": "esp32s3",
+  "abi": 2,
+  "min_os": "1.5.4",
+  "targets": [
+    "internal",
+    "sd",
+    "usb"
+  ],
+  "screens": [
+    "ILI9488",
+    "ILI9341",
+    "VGA"
+  ],
+  "permissions": [
+    "graphics"
+  ],
+  "build": {
+    "output": "hello_cpp",
+    "source": "src/main.cpp",
+    "standard": "fvm1-cpp"
+  },
+  "dependencies": {
+    "freslest-vm": "0.2.0"
+  }
+}

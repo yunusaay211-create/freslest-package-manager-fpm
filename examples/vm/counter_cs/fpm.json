@@ -1,0 +1,34 @@
+{
+  "id": "counter-cs",
+  "name": "counter_cs",
+  "version": 1,
+  "developer": "counter-cs",
+  "description": "Freslest cs app",
+  "category": 2,
+  "entry": "main",
+  "target": "esp32s3",
+  "abi": 2,
+  "min_os": "1.5.4",
+  "targets": [
+    "internal",
+    "sd",
+    "usb"
+  ],
+  "screens": [
+    "ILI9488",
+    "ILI9341",
+    "VGA"
+  ],
+  "permissions": [
+    "graphics",
+    "input"
+  ],
+  "build": {
+    "output": "counter_cs",
+    "source": "src/Main.cs",
+    "standard": "fvm1-cs"
+  },
+  "dependencies": {
+    "freslest-vm": "0.2.0"
+  }
+}
